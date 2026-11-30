@@ -6,7 +6,7 @@ This page is introductory guidance for the GitHub library. Read the source publi
 
 ## 1 Read the relevant starting sections
 
-Open the [TRAIT Framework](https://github.com/tgiardino-mwa/managing-hybrid-intelligence/releases/download/v1.1.0MHI_01_TRAIT_Framework_2026-12.pdf) and the [Employee Guide](https://github.com/tgiardino-mwa/managing-hybrid-intelligence/releases/download/v1.1.0MHI_03_Employee_Field_Guide_2026-12.pdf).
+Open the [TRAIT Framework](https://github.com/tgiardino-mwa/managing-hybrid-intelligence/releases/download/v1.1.0/MHI_01_TRAIT_Framework_2026-12.pdf) and the [Employee Guide](https://github.com/tgiardino-mwa/managing-hybrid-intelligence/releases/download/v1.1.0/MHI_03_Employee_Field_Guide_2026-12.pdf).
 
 Leaders can begin with TRAIT's executive navigation and planning guidance. Employees can begin with the Employee Guide's opening instructions, then use its contents to find the issue closest to their work. Researchers should record the edition and section they examine.
 
