@@ -2,6 +2,14 @@
 
 This log tracks the GitHub publication package. The original publications retain their own version numbers and revision histories.
 
+## Version 1.1.0 | December 2026 editions
+
+- Published TRAIT Framework v2.2 and Working With Digital Labor: Employee Field Guide v1.3.
+- Updated guidance on shared assignments, human intervention capacity, operating evidence, and continuity when digital labor is restricted or withdrawn.
+- Added 11 Field Tools, each with a presentation and practitioner notes.
+
+See the [December release](https://github.com/tgiardino-mwa/managing-hybrid-intelligence/releases/tag/v1.1.0) for exact downloads and the GitHub publication date.
+
 ## Version 1.0.0
 
 Initial GitHub publication package containing:
