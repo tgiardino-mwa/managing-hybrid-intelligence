@@ -1,5 +1,18 @@
 # Publication records
 
+## December 2026 editions
+
+| Publication | Edition | Download | Publisher page |
+| --- | --- | --- | --- |
+| The Responsible AI Transition (TRAIT) Framework | 2.2 | [159-page PDF](https://github.com/tgiardino-mwa/managing-hybrid-intelligence/releases/download/v1.1.0MHI_01_TRAIT_Framework_2026-12.pdf) | [TRAIT Framework](https://myworkforceagents.ai/ai-transition-framework) |
+| Working With Digital Labor: Employee Field Guide | 1.3 | [37-page PDF](https://github.com/tgiardino-mwa/managing-hybrid-intelligence/releases/download/v1.1.0MHI_03_Employee_Field_Guide_2026-12.pdf) | [Employee Field Guide](https://myworkforceagents.ai/employee-digital-labor-fm) |
+
+The [December GitHub release](https://github.com/tgiardino-mwa/managing-hybrid-intelligence/releases/tag/v1.1.0) also includes 11 field tool presentations and their practitioner notes. See the [publisher’s Field Tools catalog](https://myworkforceagents.ai/field-tools) for additional resources.
+
+## November 2026 archive
+
+See [release v1.0.0](https://github.com/tgiardino-mwa/managing-hybrid-intelligence/releases/tag/v1.0.0) for the original package.
+
 The repository contains the following November 2026 publications. The PDFs are preserved as supplied for this repository, with standardized filenames. Each record identifies the included copy and its official publication page.
 
 ## The Responsible AI Transition Framework
