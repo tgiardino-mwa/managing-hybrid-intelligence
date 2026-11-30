@@ -2,6 +2,8 @@
 
 ## Existing publication terms
 
+For the December editions, see Publication Rights and Responsible Use on [TRAIT v2.2 PDF page 3](https://github.com/tgiardino-mwa/managing-hybrid-intelligence/releases/download/v1.1.0/MHI_01_TRAIT_Framework_2026-12.pdf#page=3) and Publication Rights and Educational Use on [Employee Field Guide v1.3 PDF page 36](https://github.com/tgiardino-mwa/managing-hybrid-intelligence/releases/download/v1.1.0/MHI_03_Employee_Field_Guide_2026-12.pdf#page=36). Consult the applicable edition’s permissions information for the proposed use. The December [Field Tools](https://github.com/tgiardino-mwa/managing-hybrid-intelligence/releases/tag/v1.1.0) are available for public use subject to any applicable notices and permissions.
+
 The TRAIT Framework and Working With Digital Labor retain the authorship, attribution, notices, and permission terms published with their respective editions.
 
 For TRAIT version 2.1, consult Publication Rights and Responsible Use on PDF page 3. For Working With Digital Labor version 1.2, consult Publication Rights and Educational Use on PDF page 32, printed page 30.
