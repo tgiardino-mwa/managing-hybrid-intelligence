@@ -1,5 +1,15 @@
 # How to cite these resources
 
+## December 2026 editions
+
+Giardino, T. J. (2026). *The Responsible AI Transition (TRAIT) Framework* (Version 2.2, December 2026). myWorkforceAgents.ai. [Versioned PDF](https://github.com/tgiardino-mwa/managing-hybrid-intelligence/releases/download/v1.1.0MHI_01_TRAIT_Framework_2026-12.pdf).
+
+Giardino, T. J. (2026). *Working With Digital Labor: A Practical Guide for Employees Navigating AI-Enabled Work* (Version 1.3, December 2026). myWorkforceAgents.ai. [Versioned PDF](https://github.com/tgiardino-mwa/managing-hybrid-intelligence/releases/download/v1.1.0MHI_03_Employee_Field_Guide_2026-12.pdf).
+
+For a field tool, cite its title, tool number, edition, and the specific presentation or notes PDF from the [December release](https://github.com/tgiardino-mwa/managing-hybrid-intelligence/releases/tag/v1.1.0).
+
+## November 2026 citations
+
 Cite the specific publication and edition that supports your work. If you rely on both resources, cite both.
 
 ## TRAIT Framework
