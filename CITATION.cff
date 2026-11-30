@@ -4,7 +4,7 @@ message: >-
   If you use the Employee Guide, cite that publication separately
   using the guidance in CITATION.md.
 title: "Managing Hybrid Intelligence Public Resource Library"
-version: "1.0.0"
+version: "1.1.0"
 authors:
   - family-names: "Giardino"
     given-names: "Timothy J."
@@ -15,6 +15,6 @@ preferred-citation:
   authors:
     - family-names: "Giardino"
       given-names: "Timothy J."
-  version: "2.1"
+  version: "2.2"
   year: 2026
-  url: "https://myworkforceagents.ai/ai-transition-framework"
+  url: "https://github.com/tgiardino-mwa/managing-hybrid-intelligence/releases/download/v1.1.0MHI_01_TRAIT_Framework_2026-12.pdf"
