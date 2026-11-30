@@ -6,7 +6,7 @@ This page is introductory guidance for the GitHub library. Read the source publi
 
 ## 1 Read the relevant starting sections
 
-Open the [TRAIT Framework](publications/TRAIT_Framework_November_2026_v2_1.pdf) and the [Employee Guide](publications/Working_With_Digital_Labor_November_2026_v1_2.pdf).
+Open the [TRAIT Framework](https://github.com/tgiardino-mwa/managing-hybrid-intelligence/releases/download/v1.1.0MHI_01_TRAIT_Framework_2026-12.pdf) and the [Employee Guide](https://github.com/tgiardino-mwa/managing-hybrid-intelligence/releases/download/v1.1.0MHI_03_Employee_Field_Guide_2026-12.pdf).
 
 Leaders can begin with TRAIT's executive navigation and planning guidance. Employees can begin with the Employee Guide's opening instructions, then use its contents to find the issue closest to their work. Researchers should record the edition and section they examine.
 
@@ -57,3 +57,7 @@ Record the publication versions, the workflow examined, the questions raised, an
 If you later share feedback here, explain whether you are offering a question, a proposed example, a reported implementation, or measured evidence. Remove sensitive information and follow [CONTRIBUTING.md](CONTRIBUTING.md).
 
 [Return to the library](README.md) · [Official introduction](https://myworkforceagents.ai/start-here)
+
+## Apply the guidance with a field tool
+
+Start with Field Tool 01 for a readiness assessment of one material workflow. The [December release](https://github.com/tgiardino-mwa/managing-hybrid-intelligence/releases/tag/v1.1.0) pairs each of the 11 field tool presentations with its practitioner notes. Record who will review the findings and set a date to check the results.
